@@ -1,0 +1,2 @@
+run:
+  pipelines: data_processing, data_science
